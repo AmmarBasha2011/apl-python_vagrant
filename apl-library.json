@@ -1,0 +1,20 @@
+{
+  "name": "python_vagrant",
+  "package": "python-vagrant",
+  "version": "1.0.0",
+  "title": "مكتبة python_vagrant — مكتبة vagrant للغة APL للغة APL",
+  "description": "مكتبة vagrant للغة APL. كلمات عربية للغة APL تلف حزمة vagrant.",
+  "entry": "python_vagrant_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-vagrant"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_vagrant"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_vagrant"
+}
